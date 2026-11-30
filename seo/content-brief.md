@@ -1,6 +1,6 @@
 # Weekly SEO/GEO content brief
 
-Generated: 2026-11-23T10:59:57.935Z
+Generated: 2026-11-30T12:01:34.046Z
 
 > Review every product, pricing, compliance, availability, and payment-rail claim against the official product interface before publishing.
 
@@ -68,6 +68,6 @@ Generated: 2026-11-23T10:59:57.935Z
 - Cross-border payments: [Google Wallet is now available on iOS in the U.S.](https://blog.google/products-and-platforms/platforms/google-pay/wallet-available-ios-united-states/)
 - Ad spend and paid media: [Build strategic A/B tests to grow your ad performance.](https://blog.google/products/ads-commerce/ads-decoded-ab-testing/)
 - Ad spend and paid media: [Win the holiday shopping season with November’s Demand Gen Drop.](https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/)
-- AI subscriptions: [Perplexity and Intelligence](https://openai.com/index/perplexity-and-intelligence)
-- AI subscriptions: [Combatting adversarial distillation](https://openai.com/index/combatting-adversarial-distillation)
+- AI subscriptions: [GPT-6 models demonstrate intrinsic protein-design capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)
+- AI subscriptions: [Searching for distant planets with Astra](https://openai.com/index/searching-for-distant-planets-with-astra)
 

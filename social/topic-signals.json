@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T10:59:57.897Z",
+  "generatedAt": "2026-11-30T12:01:33.859Z",
   "buckets": [
     {
       "bucket": "cross-border-payments",
@@ -81,33 +81,33 @@
       "url": "https://openai.com/news/rss.xml",
       "items": [
         {
-          "title": "Perplexity and Intelligence",
-          "link": "https://openai.com/index/perplexity-and-intelligence",
-          "pubDate": "Sun, 22 Nov 2026 00:00:00 GMT",
+          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+          "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "pubDate": "Tue, 24 Nov 2026 13:00:00 GMT",
           "source": ""
         },
         {
-          "title": "Combatting adversarial distillation",
-          "link": "https://openai.com/index/combatting-adversarial-distillation",
-          "pubDate": "Fri, 20 Nov 2026 10:00:00 GMT",
+          "title": "Searching for distant planets with Astra",
+          "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
+          "pubDate": "Tue, 24 Nov 2026 11:00:00 GMT",
           "source": ""
         },
         {
-          "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-          "link": "https://openai.com/business/customer-stories/hebbia",
-          "pubDate": "Fri, 20 Nov 2026 00:00:00 GMT",
+          "title": "How Intentful uses dots to make more time for growth",
+          "link": "https://openai.com/business/customer-stories/intentful-dots",
+          "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT",
           "source": ""
         },
         {
-          "title": "Can AI help scientists identify promising drug candidates?",
-          "link": "https://openai.com/index/introducing-medchembench",
-          "pubDate": "Fri, 20 Nov 2026 00:00:00 GMT",
+          "title": "How iFood scales coding agents across 15,000 repositories",
+          "link": "https://openai.com/business/customer-stories/ifood",
+          "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT",
           "source": ""
         },
         {
-          "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-          "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-          "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "title": "Clay helps sales teams win with Codex and ChatGPT",
+          "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+          "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT",
           "source": ""
         }
       ]
