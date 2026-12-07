@@ -1,6 +1,6 @@
 # Weekly SEO/GEO content brief
 
-Generated: 2026-11-30T12:01:34.046Z
+Generated: 2026-12-07T11:53:20.498Z
 
 > Review every product, pricing, compliance, availability, and payment-rail claim against the official product interface before publishing.
 
@@ -66,8 +66,8 @@ Generated: 2026-11-30T12:01:34.046Z
 
 - Cross-border payments: [Put Gemini to work for you](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/)
 - Cross-border payments: [Google Wallet is now available on iOS in the U.S.](https://blog.google/products-and-platforms/platforms/google-pay/wallet-available-ios-united-states/)
-- Ad spend and paid media: [Build strategic A/B tests to grow your ad performance.](https://blog.google/products/ads-commerce/ads-decoded-ab-testing/)
-- Ad spend and paid media: [Win the holiday shopping season with November’s Demand Gen Drop.](https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/)
-- AI subscriptions: [GPT-6 models demonstrate intrinsic protein-design capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)
-- AI subscriptions: [Searching for distant planets with Astra](https://openai.com/index/searching-for-distant-planets-with-astra)
+- Ad spend and paid media: [Stay ahead of culture with YouTube Insights.](https://blog.google/products/ads-commerce/youtube-insights-launch/)
+- Ad spend and paid media: [6 tips to stay safe online and spot modern advertising scams](https://blog.google/products/ads-commerce/how-to-spot-scam-ads/)
+- AI subscriptions: [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)
+- AI subscriptions: [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)
 

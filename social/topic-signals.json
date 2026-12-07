@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:01:33.859Z",
+  "generatedAt": "2026-12-07T11:53:20.446Z",
   "buckets": [
     {
       "bucket": "cross-border-payments",
@@ -44,6 +44,24 @@
       "url": "https://blog.google/products/ads-commerce/rss/",
       "items": [
         {
+          "title": "Stay ahead of culture with YouTube Insights.",
+          "link": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+          "pubDate": "Thu, 03 Dec 2026 09:26:00 +0000",
+          "source": ""
+        },
+        {
+          "title": "6 tips to stay safe online and spot modern advertising scams",
+          "link": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
+          "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
+          "source": ""
+        },
+        {
+          "title": "What this year’s Black Friday trends say about how people shop",
+          "link": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+          "pubDate": "Mon, 30 Nov 2026 19:00:00 +0000",
+          "source": ""
+        },
+        {
           "title": "Build strategic A/B tests to grow your ad performance.",
           "link": "https://blog.google/products/ads-commerce/ads-decoded-ab-testing/",
           "pubDate": "Thu, 19 Nov 2026 17:00:00 +0000",
@@ -54,24 +72,6 @@
           "link": "https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/",
           "pubDate": "Wed, 18 Nov 2026 17:00:00 +0000",
           "source": ""
-        },
-        {
-          "title": "How to find the best Black Friday deals and shop smarter",
-          "link": "https://blog.google/products-and-platforms/products/shopping/black-friday-cyber-monday-shopping-tips-2026/",
-          "pubDate": "Mon, 16 Nov 2026 14:00:00 +0000",
-          "source": ""
-        },
-        {
-          "title": "We’re introducing a new transparency tool for invalid traffic in Google Ads.",
-          "link": "https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/",
-          "pubDate": "Thu, 12 Nov 2026 13:00:00 +0000",
-          "source": ""
-        },
-        {
-          "title": "Holiday 100: Your guide to this year’s top trending gifts",
-          "link": "https://blog.google/products-and-platforms/products/shopping/holiday-100-gift-guide-2026/",
-          "pubDate": "Mon, 09 Nov 2026 12:00:00 +0000",
-          "source": ""
         }
       ]
     },
@@ -81,33 +81,33 @@
       "url": "https://openai.com/news/rss.xml",
       "items": [
         {
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-          "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "pubDate": "Tue, 24 Nov 2026 13:00:00 GMT",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "pubDate": "Sat, 05 Dec 2026 09:00:00 GMT",
           "source": ""
         },
         {
-          "title": "Searching for distant planets with Astra",
-          "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-          "pubDate": "Tue, 24 Nov 2026 11:00:00 GMT",
+          "title": "Expanding AI access for California’s public servants",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "pubDate": "Fri, 04 Dec 2026 16:00:00 GMT",
           "source": ""
         },
         {
-          "title": "How Intentful uses dots to make more time for growth",
-          "link": "https://openai.com/business/customer-stories/intentful-dots",
-          "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT",
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
           "source": ""
         },
         {
-          "title": "How iFood scales coding agents across 15,000 repositories",
-          "link": "https://openai.com/business/customer-stories/ifood",
-          "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT",
+          "title": "How we measure alignment",
+          "link": "https://openai.com/index/how-we-measure-alignment",
+          "pubDate": "Thu, 03 Dec 2026 12:00:00 GMT",
           "source": ""
         },
         {
-          "title": "Clay helps sales teams win with Codex and ChatGPT",
-          "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-          "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "link": "https://openai.com/business/customer-stories/intuit",
+          "pubDate": "Thu, 03 Dec 2026 14:00:00 GMT",
           "source": ""
         }
       ]
