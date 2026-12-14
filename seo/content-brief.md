@@ -1,6 +1,6 @@
 # Weekly SEO/GEO content brief
 
-Generated: 2026-12-07T11:53:20.498Z
+Generated: 2026-12-14T17:49:53.932Z
 
 > Review every product, pricing, compliance, availability, and payment-rail claim against the official product interface before publishing.
 
@@ -64,10 +64,10 @@ Generated: 2026-12-07T11:53:20.498Z
 
 ## Current external signals to review
 
+- Cross-border payments: [UCP checkout expands across Google and more platforms](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/)
 - Cross-border payments: [Put Gemini to work for you](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/)
-- Cross-border payments: [Google Wallet is now available on iOS in the U.S.](https://blog.google/products-and-platforms/platforms/google-pay/wallet-available-ios-united-states/)
-- Ad spend and paid media: [Stay ahead of culture with YouTube Insights.](https://blog.google/products/ads-commerce/youtube-insights-launch/)
-- Ad spend and paid media: [6 tips to stay safe online and spot modern advertising scams](https://blog.google/products/ads-commerce/how-to-spot-scam-ads/)
-- AI subscriptions: [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)
-- AI subscriptions: [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)
+- Ad spend and paid media: [UCP checkout expands across Google and more platforms](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/)
+- Ad spend and paid media: [Spark new demand in 2027 with December’s Demand Gen Drop.](https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/)
+- AI subscriptions: [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026)
+- AI subscriptions: [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
 

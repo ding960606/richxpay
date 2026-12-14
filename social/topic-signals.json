@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-07T11:53:20.446Z",
+  "generatedAt": "2026-12-14T17:49:53.898Z",
   "buckets": [
     {
       "bucket": "cross-border-payments",
       "label": "Cross-border payments",
       "url": "https://blog.google/products/google-pay/rss/",
       "items": [
+        {
+          "title": "UCP checkout expands across Google and more platforms",
+          "link": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+          "pubDate": "Thu, 10 Dec 2026 17:00:00 +0000",
+          "source": ""
+        },
         {
           "title": "Put Gemini to work for you",
           "link": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
@@ -29,12 +35,6 @@
           "link": "https://blog.google/products-and-platforms/platforms/google-pay/zero-knowledge-proof-library-linux-foundation/",
           "pubDate": "Wed, 02 Sep 2026 16:00:00 +0000",
           "source": ""
-        },
-        {
-          "title": "Tap to pay with Google Pay is coming to Walmart.",
-          "link": "https://blog.google/products-and-platforms/platforms/google-pay/tap-to-pay-google-pay-walmart/",
-          "pubDate": "Fri, 21 Aug 2026 14:00:00 +0000",
-          "source": ""
         }
       ]
     },
@@ -43,6 +43,24 @@
       "label": "Ad spend and paid media",
       "url": "https://blog.google/products/ads-commerce/rss/",
       "items": [
+        {
+          "title": "UCP checkout expands across Google and more platforms",
+          "link": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+          "pubDate": "Thu, 10 Dec 2026 17:00:00 +0000",
+          "source": ""
+        },
+        {
+          "title": "Spark new demand in 2027 with December’s Demand Gen Drop.",
+          "link": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
+          "pubDate": "Thu, 10 Dec 2026 17:00:00 +0000",
+          "source": ""
+        },
+        {
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
+          "source": ""
+        },
         {
           "title": "Stay ahead of culture with YouTube Insights.",
           "link": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
@@ -54,24 +72,6 @@
           "link": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
           "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
           "source": ""
-        },
-        {
-          "title": "What this year’s Black Friday trends say about how people shop",
-          "link": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
-          "pubDate": "Mon, 30 Nov 2026 19:00:00 +0000",
-          "source": ""
-        },
-        {
-          "title": "Build strategic A/B tests to grow your ad performance.",
-          "link": "https://blog.google/products/ads-commerce/ads-decoded-ab-testing/",
-          "pubDate": "Thu, 19 Nov 2026 17:00:00 +0000",
-          "source": ""
-        },
-        {
-          "title": "Win the holiday shopping season with November’s Demand Gen Drop.",
-          "link": "https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/",
-          "pubDate": "Wed, 18 Nov 2026 17:00:00 +0000",
-          "source": ""
         }
       ]
     },
@@ -81,33 +81,33 @@
       "url": "https://openai.com/news/rss.xml",
       "items": [
         {
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "pubDate": "Sat, 05 Dec 2026 09:00:00 GMT",
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "link": "https://openai.com/index/norad-tracks-santa-2026",
+          "pubDate": "Mon, 14 Dec 2026 20:00:00 GMT",
           "source": ""
         },
         {
-          "title": "Expanding AI access for California’s public servants",
-          "link": "https://openai.com/index/expanding-ai-access-california-government",
-          "pubDate": "Fri, 04 Dec 2026 16:00:00 GMT",
+          "title": "Introducing GPT‑6.3 Astra",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "pubDate": "Fri, 11 Dec 2026 19:00:00 GMT",
           "source": ""
         },
         {
-          "title": "Sierra completes 3 months of work in 2 days with Codex",
-          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
           "source": ""
         },
         {
-          "title": "How we measure alignment",
-          "link": "https://openai.com/index/how-we-measure-alignment",
-          "pubDate": "Thu, 03 Dec 2026 12:00:00 GMT",
+          "title": "Investing in San Francisco",
+          "link": "https://openai.com/index/investing-in-san-francisco-housing",
+          "pubDate": "Thu, 10 Dec 2026 15:00:00 GMT",
           "source": ""
         },
         {
-          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "link": "https://openai.com/business/customer-stories/intuit",
-          "pubDate": "Thu, 03 Dec 2026 14:00:00 GMT",
+          "title": "Honoring human rights defenders",
+          "link": "https://openai.com/index/honoring-human-rights-defenders",
+          "pubDate": "Thu, 10 Dec 2026 14:00:00 GMT",
           "source": ""
         }
       ]
